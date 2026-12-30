@@ -45,5 +45,13 @@
   "reenumerate_failed": "启用控制器后，Windows 未重新枚举触摸设备：",
   "icon_missing": "找不到系统托盘图标：",
   "language_saved": "语言设置已保存，系统托盘程序将使用新语言重新启动。",
+  "menu_on": "启用",
+  "menu_off": "禁用",
+  "menu_start": "开机自启",
+  "menu_exit": "退出",
+  "notice_on": "触摸屏已开启",
+  "notice_off": "触摸屏已关闭",
+  "replace_start": "要停用旧版的登录任务，改为启动此版本吗？",
+  "installed_short": "已安装",
   "install_update": "安装／更新"
 }

@@ -45,5 +45,13 @@
   "reenumerate_failed": "컨트롤러를 켠 후 Windows가 터치 장치를 다시 검색하지 못했습니다:",
   "icon_missing": "트레이 아이콘을 찾을 수 없습니다:",
   "language_saved": "언어 설정을 저장했습니다. 트레이 앱이 선택한 언어로 다시 시작됩니다.",
+  "menu_on": "활성화",
+  "menu_off": "비활성화",
+  "menu_start": "Windows 시작 시 실행",
+  "menu_exit": "종료",
+  "notice_on": "터치스크린 켜짐",
+  "notice_off": "터치스크린 꺼짐",
+  "replace_start": "이전 버전 대신 이 버전을 자동으로 시작할까요?",
+  "installed_short": "설치됨",
   "install_update": "설치／업데이트"
 }

@@ -45,5 +45,13 @@
   "reenumerate_failed": "Windows no volvió a detectar la pantalla táctil después de activar el controlador:",
   "icon_missing": "No se encontró el icono de la bandeja:",
   "language_saved": "Preferencia de idioma guardada. La aplicación de la bandeja se reiniciará con el idioma seleccionado.",
+  "menu_on": "Activar",
+  "menu_off": "Desactivar",
+  "menu_start": "Iniciar con Windows",
+  "menu_exit": "Salir",
+  "notice_on": "Pantalla táctil activada",
+  "notice_off": "Pantalla táctil desactivada",
+  "replace_start": "¿Desactivar el inicio automático de la versión anterior e iniciar esta versión en su lugar?",
+  "installed_short": "Instalado",
   "install_update": "Instalar / Actualizar"
 }

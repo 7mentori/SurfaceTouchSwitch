@@ -1,6 +1,18 @@
-﻿# Surface Touch Switch
+# Surface Touch Switch v3.0.0
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko-KR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Español](README.es-ES.md)
+
+[**SurfaceTouchSwitch.exe**](https://github.com/7mentori/SurfaceTouchSwitch/releases/download/v3.0.0/SurfaceTouchSwitch.exe) · Windows 10 (2004+) / 11 x64 · .NET Framework 4.8 · 190 KiB
+
+Surface Pro 7 のタッチ操作を通知領域から切り替えます。旧版を終了し、インストール不要の EXE を管理者権限で実行します。左クリックで切り替えると、完了時に一度だけ通知されます。右クリックで有効化、無効化、自動起動、終了を選べます。
+
+ベータ版で自動起動を設定済みの場合は、新版で一度オフにしてからオンにしてください。マウスやキーボードを用意してください。ペンや外部タッチ画面にも影響する場合があります。終了時にタッチ状態は変わりません。EXE は未署名です。
+
+[MIT](LICENSE) · [v3.0.0](https://github.com/7mentori/SurfaceTouchSwitch/releases/tag/v3.0.0)
+
+<details>
+<summary>v2.3.2 · PowerShell / VBS</summary>
+
 
 Surface Pro 7 向けの Windows タッチスクリーン切替ツールです。Windows PnP の有効／無効機能を使用し、`TouchGate` レジストリ値は変更しません。
 
@@ -31,3 +43,5 @@ Windows 10 2004 以降または Windows 11、Windows PowerShell 5.1、PnpDevice 
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+</details>

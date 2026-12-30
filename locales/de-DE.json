@@ -45,5 +45,13 @@
   "reenumerate_failed": "Windows hat den Touchscreen nach Aktivierung des Controllers nicht erneut erkannt:",
   "icon_missing": "Taskleistensymbol nicht gefunden:",
   "language_saved": "Spracheinstellung gespeichert. Die Taskleisten-App wird mit der ausgewählten Sprache neu gestartet.",
+  "menu_on": "Aktivieren",
+  "menu_off": "Deaktivieren",
+  "menu_start": "Mit Windows starten",
+  "menu_exit": "Beenden",
+  "notice_on": "Touchscreen eingeschaltet",
+  "notice_off": "Touchscreen ausgeschaltet",
+  "replace_start": "Den Autostart der alten Version deaktivieren und diese Version automatisch starten?",
+  "installed_short": "Installiert",
   "install_update": "Installieren / Aktualisieren"
 }

@@ -45,5 +45,13 @@
   "reenumerate_failed": "Windows did not re-enumerate the touchscreen after enabling the controller:",
   "icon_missing": "Tray icon not found:",
   "language_saved": "Language preference saved. The tray app will restart with the selected language.",
+  "menu_on": "Enable",
+  "menu_off": "Disable",
+  "menu_start": "Start with Windows",
+  "menu_exit": "Exit",
+  "notice_on": "Touchscreen on",
+  "notice_off": "Touchscreen off",
+  "replace_start": "Disable the old startup task and start this version instead?",
+  "installed_short": "Installed",
   "install_update": "Install / Update"
 }

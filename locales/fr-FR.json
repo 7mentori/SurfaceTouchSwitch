@@ -45,5 +45,13 @@
   "reenumerate_failed": "Windows n’a pas redétecté l’écran tactile après activation du contrôleur :",
   "icon_missing": "Icône de la zone de notification introuvable:",
   "language_saved": "Préférence linguistique enregistrée. L’application de la zone de notification redémarrera dans la langue choisie.",
+  "menu_on": "Activer",
+  "menu_off": "Désactiver",
+  "menu_start": "Démarrer avec Windows",
+  "menu_exit": "Quitter",
+  "notice_on": "Écran tactile activé",
+  "notice_off": "Écran tactile désactivé",
+  "replace_start": "Désactiver le démarrage automatique de l’ancienne version et lancer cette version à la place ?",
+  "installed_short": "Installé",
   "install_update": "Installer / Mettre à jour"
 }

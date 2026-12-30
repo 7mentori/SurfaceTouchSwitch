@@ -1,6 +1,18 @@
-﻿# Surface Touch Switch
+# Surface Touch Switch v3.0.0
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Español](README.es-ES.md)
+
+[**SurfaceTouchSwitch.exe**](https://github.com/7mentori/SurfaceTouchSwitch/releases/download/v3.0.0/SurfaceTouchSwitch.exe) · Windows 10 (2004+) / 11 x64 · .NET Framework 4.8 · 190 KiB
+
+从 Windows 系统托盘切换 Surface Pro 7 触摸屏。退出旧版，运行免安装 EXE 并批准管理员权限。左键切换，成功后仅通知一次。右键可启用、禁用、设置开机自启或退出。
+
+若旧测试版已开启自启，请在新版中取消再勾选，以更新启动副本。请准备鼠标或键盘。停用控制器可能影响触控笔及外接触摸屏。退出程序不会恢复触控。程序未签名。
+
+[MIT](LICENSE) · [v3.0.0](https://github.com/7mentori/SurfaceTouchSwitch/releases/tag/v3.0.0)
+
+<details>
+<summary>v2.3.2 · PowerShell / VBS</summary>
+
 
 面向 Surface Pro 7 的 Windows 系统托盘触摸屏开关。使用 Windows PnP 设备启用／禁用机制，不修改 `TouchGate` 注册表值。
 
@@ -31,3 +43,5 @@
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+</details>

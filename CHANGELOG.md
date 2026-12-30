@@ -1,4 +1,11 @@
-﻿# Changelog
+# Changelog
+
+## v3.0.0
+
+- Distribute one portable Windows x64 executable with embedded icons and eight languages. No PowerShell or VBS is needed at runtime.
+- Identify touchscreen HID collections by hardware usage as well as localized device names. Recheck device state after switching and attempt rollback on failure.
+- Show one confirmation after a successful switch. Right-click for Enable, Disable, Start with Windows, or Exit.
+- Make sign-in startup optional. To update a previously enabled startup copy, turn it off and back on from the new executable.
 
 ## v2.3.2
 - Fixed an installer self-termination issue. Process cleanup now targets only PowerShell processes whose `-File` argument points to `TouchSwitch.ps1`, and explicitly excludes the current process.
@@ -72,5 +79,3 @@
 ## v2.2.1
 - 修正 VBS 啟動器編碼：改為 Windows Script Host 可正確辨識的 UTF-16 LE BOM，避免 UTF-8 BOM 被當成非法字元而出現 800A0408。
 - 增加管理介面 PowerShell 檔案存在檢查及清楚的錯誤提示。
-
-

@@ -1,6 +1,18 @@
-﻿# Surface Touch Switch
+# Surface Touch Switch v3.0.0
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Français](README.fr-FR.md) · [Español](README.es-ES.md)
+
+[**SurfaceTouchSwitch.exe**](https://github.com/7mentori/SurfaceTouchSwitch/releases/download/v3.0.0/SurfaceTouchSwitch.exe) · Windows 10 (2004+) / 11 x64 · .NET Framework 4.8 · 190 KiB
+
+Schalten Sie den Touchscreen des Surface Pro 7 über den Infobereich um. Beenden Sie die alte Version und starten Sie die portable EXE mit Administratorrechten. Ein Linksklick schaltet um und eine Meldung bestätigt den Wechsel. Per Rechtsklick können Sie Touch aktivieren, deaktivieren, den Autostart einstellen oder die App beenden.
+
+Bei aktivem Beta-Autostart schalten Sie ihn in der neuen Version aus und wieder ein. Halten Sie Maus oder Tastatur bereit. Stift und externe Touchscreens können betroffen sein. Beim Beenden bleibt der Zustand erhalten. Die EXE ist nicht signiert.
+
+[MIT](LICENSE) · [v3.0.0](https://github.com/7mentori/SurfaceTouchSwitch/releases/tag/v3.0.0)
+
+<details>
+<summary>v2.3.2 · PowerShell / VBS</summary>
+
 
 Ein Windows-Tool für die Taskleiste zum Umschalten des Touchscreens, primär für Surface Pro 7. Es verwendet die Windows-PnP-Gerätefunktionen und ändert nicht den Registrierungswert `TouchGate`.
 
@@ -31,3 +43,5 @@ Im Manager auf Deinstallieren klicken und UAC bestätigen. Aufgabe und Programmd
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+</details>

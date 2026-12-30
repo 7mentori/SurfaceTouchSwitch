@@ -1,6 +1,18 @@
-﻿# Surface Touch Switch
+# Surface Touch Switch v3.0.0
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Español](README.es-ES.md)
+
+[**SurfaceTouchSwitch.exe**](https://github.com/7mentori/SurfaceTouchSwitch/releases/download/v3.0.0/SurfaceTouchSwitch.exe) · Windows 10 (2004+) / 11 x64 · .NET Framework 4.8 · 190 KiB
+
+Surface Pro 7 터치스크린을 시스템 트레이에서 전환합니다. 이전 버전을 종료하고 설치 없이 EXE를 관리자 권한으로 실행하세요. 왼쪽 클릭으로 전환하면 완료 알림이 한 번 표시됩니다. 오른쪽 클릭으로 활성화, 비활성화, 자동 시작 또는 종료를 선택합니다.
+
+베타 버전에서 자동 시작을 사용했다면 새 버전에서 껐다가 다시 켜세요. 마우스나 키보드를 준비하세요. 펜과 외부 터치스크린에도 영향을 줄 수 있습니다. 종료해도 터치 상태가 유지됩니다. 서명되지 않은 EXE입니다.
+
+[MIT](LICENSE) · [v3.0.0](https://github.com/7mentori/SurfaceTouchSwitch/releases/tag/v3.0.0)
+
+<details>
+<summary>v2.3.2 · PowerShell / VBS</summary>
+
 
 Surface Pro 7용 Windows 시스템 트레이 터치스크린 전환 도구입니다. Windows PnP 장치 활성화／비활성화 기능을 사용하며 `TouchGate` 레지스트리 값은 수정하지 않습니다.
 
@@ -31,3 +43,5 @@ Windows 10 2004 이상 또는 Windows 11, Windows PowerShell 5.1 및 PnpDevice �
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+</details>

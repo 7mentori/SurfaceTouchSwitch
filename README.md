@@ -1,6 +1,24 @@
-﻿# Surface Touch Switch
+# Surface Touch Switch v3.0.0
 
 [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Español](README.es-ES.md)
+
+[**SurfaceTouchSwitch.exe**](https://github.com/7mentori/SurfaceTouchSwitch/releases/download/v3.0.0/SurfaceTouchSwitch.exe) · Windows 10 (2004+) / 11 x64 · .NET Framework 4.8 · 190 KiB
+
+Toggle the Surface Pro 7 touchscreen from the Windows system tray. One portable executable includes eight languages and all tray icons.
+
+1. Connect a mouse or keyboard and exit any earlier version. Run the downloaded EXE and approve the administrator prompt. No setup is required.
+2. Left-click the tray icon to toggle touch. One notification confirms the new state. Right-click for **Enable**, **Disable**, **Start with Windows** or **Exit**.
+3. Optional startup creates a sign-in task and a protected copy under Program Files. Turning it off removes the task and retains the copy. When upgrading from a beta with startup enabled, toggle this option off and back on in the new version.
+
+**Before disabling touch** — The controller can also affect Surface Pen, Dial, the touch keyboard and external touchscreens. Exiting leaves touch in its current state. To recover, use Device Manager to enable Intel(R) Precise Touch Device first, then HID-compliant touch screen.
+
+The executable is unsigned. The C# app uses Windows PnPUtil and requires no VBS or PowerShell at runtime. See [build instructions](native/README.md) and [release history](CHANGELOG.md).
+
+[MIT](LICENSE) · [v3.0.0](https://github.com/7mentori/SurfaceTouchSwitch/releases/tag/v3.0.0)
+
+<details>
+<summary>v2.3.2 · PowerShell / VBS</summary>
+
 
 A lightweight Windows system-tray touchscreen toggle designed and tested primarily for Surface Pro 7. It uses Windows PnP device enable/disable commands and does not modify the `TouchGate` registry value.
 
@@ -52,3 +70,5 @@ Translation improvements are welcome. Add or update a locale JSON file using the
 
 ## License
 MIT License. See [LICENSE](LICENSE).
+
+</details>

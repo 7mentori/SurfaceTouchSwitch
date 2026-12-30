@@ -1,6 +1,18 @@
-﻿# Surface Touch Switch
+# Surface Touch Switch v3.0.0
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md)
+
+[**SurfaceTouchSwitch.exe**](https://github.com/7mentori/SurfaceTouchSwitch/releases/download/v3.0.0/SurfaceTouchSwitch.exe) · Windows 10 (2004+) / 11 x64 · .NET Framework 4.8 · 190 KiB
+
+Controla la pantalla táctil de Surface Pro 7 desde la bandeja del sistema. Cierra la versión anterior y ejecuta el EXE portátil con permisos de administrador. Un clic izquierdo cambia el estado y muestra una sola notificación. El clic derecho permite activar o desactivar la pantalla, configurar el inicio automático o salir.
+
+Si usabas el inicio automático en la beta, desactívalo y vuelve a activarlo en esta versión. Ten a mano un ratón o teclado. El lápiz y otras pantallas táctiles pueden verse afectados. Salir conserva el estado actual. El EXE no tiene firma digital.
+
+[MIT](LICENSE) · [v3.0.0](https://github.com/7mentori/SurfaceTouchSwitch/releases/tag/v3.0.0)
+
+<details>
+<summary>v2.3.2 · PowerShell / VBS</summary>
+
 
 Herramienta de Windows en la bandeja del sistema para alternar la pantalla táctil, diseñada principalmente para Surface Pro 7. Utiliza las funciones PnP de Windows y no modifica el valor de registro `TouchGate`.
 
@@ -31,3 +43,5 @@ En el administrador, pulsa Desinstalar y acepta UAC. Se eliminan la tarea progra
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+</details>

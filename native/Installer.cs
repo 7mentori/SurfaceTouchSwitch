@@ -153,7 +153,7 @@ static class Installer {
             shortcut.Save();
             using(var key=Registry.CurrentUser.CreateSubKey(Entry)) {
                 key.SetValue("DisplayName",App.Title+" 3");
-                key.SetValue("DisplayVersion","3.0.0-beta.3");
+                key.SetValue("DisplayVersion","3.0.0");
                 key.SetValue("DisplayIcon",Exe);
                 key.SetValue("InstallLocation",Folder);
                 key.SetValue("UninstallString","\""+Exe+"\" /uninstall");
@@ -221,7 +221,7 @@ class Manager : Form {
         panel.Controls.Add(language);
         panel.Controls.Add(actions);
         Action render=()=>{
-            status.Text="v3.0.0-beta.3   ·   "+App.T(File.Exists(Installer.Exe)?"installed_short":"status_missing");
+            status.Text="v3.0.0   ·   "+App.T(File.Exists(Installer.Exe)?"installed_short":"status_missing");
             actions.Controls.Clear();
 #if SETUP
             Add("install_update",()=>{ if(Installer.Install(Selected)) Close(); });

@@ -41,7 +41,7 @@ class Tests {
             return;
         }
         if(args.Contains("verify")) {
-            var setup=Assembly.LoadFile(Path.GetFullPath(@"bin\dev3\Setup.exe"));
+            var setup=Assembly.LoadFile(Path.GetFullPath(@"bin\tools\Setup.exe"));
             var setupApp=setup.GetType("App");
             setupApp.GetMethod("Localize").Invoke(null,new object[]{"zh-TW"});
             using(var form=(System.Windows.Forms.Form)Activator.CreateInstance(setup.GetType("Manager"),new object[]{"zh-TW"}))
@@ -49,7 +49,7 @@ class Tests {
             using(var s=setup.GetManifestResourceStream("payload"))
             using(var buffer=new MemoryStream()) {
                 s.CopyTo(buffer);
-                Check(buffer.ToArray().SequenceEqual(File.ReadAllBytes(@"bin\beta3\SurfaceTouchSwitch.exe")),"setup payload");
+                Check(buffer.ToArray().SequenceEqual(File.ReadAllBytes(@"bin\release\SurfaceTouchSwitch.exe")),"setup payload");
             }
             return;
         }

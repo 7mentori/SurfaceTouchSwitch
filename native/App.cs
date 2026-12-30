@@ -12,7 +12,7 @@ using System.Web.Script.Serialization;
 using Microsoft.Win32;
 
 [assembly: AssemblyVersion("3.0.0.0")]
-[assembly: AssemblyInformationalVersion("3.0.0-beta.3")]
+[assembly: AssemblyInformationalVersion("3.0.0")]
 [assembly: AssemblyProduct("Surface Touch Switch")]
 [assembly: AssemblyTitle("Surface Touch Switch")]
 class App {

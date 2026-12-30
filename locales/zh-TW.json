@@ -45,5 +45,13 @@
   "reenumerate_failed": "啟用控制器後，Windows 未重新列舉觸控裝置：",
   "icon_missing": "找不到系統匣圖示：",
   "language_saved": "語言設定已儲存，系統匣程式將以新語言重新啟動。",
+  "menu_on": "啟用",
+  "menu_off": "禁用",
+  "menu_start": "跟隨開機啟動",
+  "menu_exit": "離開",
+  "notice_on": "觸控螢幕開啟",
+  "notice_off": "觸控螢幕關閉",
+  "replace_start": "要停用舊版的登入排程，改為啟動此版本嗎？",
+  "installed_short": "已安裝",
   "install_update": "安裝／更新"
 }

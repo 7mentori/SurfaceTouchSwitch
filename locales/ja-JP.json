@@ -45,5 +45,13 @@
   "reenumerate_failed": "コントローラー有効化後、Windows がタッチデバイスを再検出しませんでした：",
   "icon_missing": "トレイアイコンが見つかりません：",
   "language_saved": "言語設定を保存しました。トレイアプリは選択した言語で再起動します。",
+  "menu_on": "有効にする",
+  "menu_off": "無効にする",
+  "menu_start": "Windows 起動時に実行",
+  "menu_exit": "終了",
+  "notice_on": "タッチスクリーン オン",
+  "notice_off": "タッチスクリーン オフ",
+  "replace_start": "旧版の自動起動を無効にして、このバージョンを自動起動しますか？",
+  "installed_short": "インストール済み",
   "install_update": "インストール／更新"
 }
